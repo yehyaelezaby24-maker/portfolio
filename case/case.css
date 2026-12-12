@@ -1,0 +1,19 @@
+*{box-sizing:border-box}body{margin:0;background:#08090c;color:#eef1f6;font:16px/1.65 Inter,system-ui,sans-serif}
+a{color:inherit}.wrap{max-width:860px;margin:0 auto;padding:0 22px}
+nav{border-bottom:1px solid #1d222c;padding:16px 0}nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+nav b{font:700 17px "Space Grotesk"}nav b span{color:#ff7a3d}nav a{text-decoration:none;color:#aab2c0;font-size:14px;margin-left:16px}nav a:hover{color:#fff}
+header{padding:56px 0 28px}.badge{display:inline-block;font:600 11px "JetBrains Mono";letter-spacing:.05em;padding:4px 10px;border-radius:999px;border:1px solid #2a3140;color:#cfd5df}
+.badge.ok{border-color:#1f5c45;color:#3ddc97}.badge.w{border-color:#5c4a1f;color:#ffc35c}
+h1{font:700 clamp(30px,4.4vw,44px)/1.15 "Space Grotesk";margin:14px 0 12px}.lead{font-size:19px;color:#cfd5df;margin:0}
+.meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#1d222c;border:1px solid #1d222c;border-radius:14px;overflow:hidden;margin:30px 0}
+.meta div{background:#0d1016;padding:14px 16px}.meta small{display:block;font:600 11px "JetBrains Mono";letter-spacing:.08em;text-transform:uppercase;color:#7d8798}.meta span{font-size:14px;color:#dfe3ea}
+@media(max-width:700px){.meta{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.vis{margin:8px 0 10px}.vis img,.vis video{width:100%;border-radius:14px;border:1px solid #1d222c;display:block;background:#000}
+.trio{display:grid;grid-template-columns:2.2fr 1fr 1fr;gap:10px;align-items:start}.cap{color:#7d8798;font-size:13px;margin:8px 0 0}
+h2{font:600 22px "Space Grotesk";margin:40px 0 10px;padding-top:24px;border-top:1px solid #1d222c}
+p,li{color:#cfd5df}ol,ul{padding-left:20px}li{margin:7px 0}li b{color:#fff}
+.res{border:1px solid #2a3140;border-left:3px solid #ff7a3d;border-radius:10px;padding:14px 16px;background:#0d1016;color:#fff}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}.chips li{margin:0;font:500 13px "JetBrains Mono";border:1px solid #2a3140;border-radius:999px;padding:4px 10px;color:#cfd5df}
+.next{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:48px 0 0;padding:24px 0;border-top:1px solid #1d222c}
+.next a{text-decoration:none;border-bottom:1px solid #ff7a3d;font-weight:600}
+footer{color:#7d8798;font-size:13px;padding:24px 0 48px}
