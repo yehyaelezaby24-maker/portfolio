@@ -2,288 +2,343 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Yahia Elezaby — AI Automation Builder (n8n, Supabase, AI agents)</title>
-<meta name="description" content="I build n8n automation systems that don't drop orders, prices or leads: restaurant ordering platforms, AI agents, WhatsApp and Telegram bots, with validation, monitoring and backups built in.">
-<meta name="theme-color" content="#0f1420">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Yahia Elezaby — AI Automation Builder">
-<meta property="og:description" content="n8n, Supabase/Postgres, WhatsApp and Telegram systems that don't drop orders, prices or leads.">
-<meta property="og:image" content="https://yehyaelezaby24-maker.github.io/portfolio/assets/img/kds-kitchen.jpg">
-<link rel="canonical" href="https://yehyaelezaby24-maker.github.io/portfolio/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1420'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='30' fill='%23f97a3c' text-anchor='middle'%3EYE%3C/text%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yahia Elezaby · n8n &amp; AI Automation Specialist</title>
+<meta name="description" content="Yahia Elezaby, n8n &amp; AI Automation Specialist: ordering systems, AI agents, WhatsApp and Telegram bots built on n8n and Postgres, load-tested before launch.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap">
-<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Cairo:wght@500;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#08090c;--bg2:#0f1218;--bg3:#151a23;--line:#222937;--ink:#eef1f6;--mute:#98a2b3;--acc:#ff7a3d;--vio:#7b6cff;--blue:#4f8cff;--ok:#3ddc97}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.06;margin:0;letter-spacing:-.02em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.mono{font-family:"JetBrains Mono",monospace}
+nav{position:sticky;top:0;z-index:9;background:rgba(8,9,12,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:60px}
+nav b{font-family:"Space Grotesk";font-size:17px}
+nav b span{color:var(--acc)}
+nav ul{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0;align-items:center}
+nav ul a{text-decoration:none;color:var(--mute);font-size:15px}
+nav ul a:hover{color:var(--ink)}
+@media(max-width:720px){nav ul li:not(:last-child){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:12px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--line);background:var(--bg3);transition:transform .2s,border-color .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);border-color:#3a4456}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#140a04;box-shadow:0 8px 30px -8px rgba(255,122,61,.6)}
+.btn.p:hover{box-shadow:0 12px 40px -8px rgba(255,122,61,.8)}
+nav .btn{min-height:38px;padding:0 16px}
+
+/* hero */
+.hero{position:relative;padding:64px 0 56px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto;height:640px;background:radial-gradient(closest-side,rgba(123,108,255,.28),transparent),radial-gradient(40% 50% at 80% 30%,rgba(79,140,255,.22),transparent 70%);animation:drift 14s ease-in-out infinite alternate;pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(#ffffff16 1px,transparent 1px);background-size:24px 24px;mask-image:radial-gradient(70% 60% at 50% 20%,#000,transparent);pointer-events:none}
+@keyframes drift{to{transform:translate3d(6%,4%,0) scale(1.08)}}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:44px;align-items:center}
+@media(max-width:940px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:13px;color:#c8cfdb;border:1px solid var(--line);border-radius:99px;padding:6px 14px;background:rgba(255,255,255,.04)}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--ok);animation:ping 2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(61,220,151,.6)}70%,100%{box-shadow:0 0 0 9px rgba(61,220,151,0)}}
+h1{font-size:clamp(40px,6.4vw,74px);margin:20px 0 6px}
+h1 .l{display:block;opacity:0;transform:translateY(28px);animation:up .8s cubic-bezier(.2,.8,.2,1) forwards}
+h1 .l:nth-child(2){animation-delay:.18s;background:linear-gradient(90deg,#fff,#b8b2ff 60%,var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes up{to{opacity:1;transform:none}}
+.kick{font-size:clamp(18px,2.2vw,22px);color:#d7dce5;margin:18px 0 10px;opacity:0;animation:up .8s .4s forwards}
+.kick b{color:var(--acc)}
+.rot{font-size:17px;color:var(--mute);margin:0 0 26px;opacity:0;animation:up .8s .55s forwards}
+.rot span{display:inline-block;color:var(--ink);font-weight:600;border-bottom:2px solid var(--acc);transition:opacity .3s,transform .3s}
+.rot span.out{opacity:0;transform:translateY(-8px)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;opacity:0;animation:up .8s .7s forwards}
+
+/* live system box */
+.sys{position:relative;background:linear-gradient(180deg,rgba(21,26,35,.9),rgba(12,15,21,.95));border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:0 40px 100px -30px rgba(0,0,0,.9),0 0 0 1px rgba(123,108,255,.08) inset;opacity:0;animation:up 1s .5s forwards}
+.sys::before{content:"";position:absolute;inset:-1px;border-radius:21px;padding:1px;background:linear-gradient(140deg,rgba(123,108,255,.6),transparent 40%,transparent 60%,rgba(255,122,61,.5));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.sys header{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--mute);margin-bottom:12px}
+.sys header span:first-child::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ok);margin-right:8px}
+.flow{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;padding:6px 0}
+.rail,.fill{position:absolute;left:10%;top:32px;height:2px}
+.rail{right:10%;background:repeating-linear-gradient(90deg,#2a3242 0 6px,transparent 6px 10px)}
+.fill{width:0;background:linear-gradient(90deg,var(--vio),var(--acc));transition:width .7s ease,height .7s ease;box-shadow:0 0 14px var(--acc)}
+.node{position:relative;text-align:center;font-size:11.5px;color:var(--mute);line-height:1.35}
+.ic{width:52px;height:52px;margin:6px auto 8px;border-radius:14px;display:grid;place-items:center;background:#161c27;border:1px solid var(--line);font:700 14px "Space Grotesk";color:var(--ink);transition:all .35s;position:relative;z-index:1}
+.ic svg{width:24px;height:24px}
+.node b{display:block;color:var(--ink);font-weight:600;font-size:13px}
+.node.on .ic{border-color:var(--acc);background:#2a1a12;box-shadow:0 0 0 4px rgba(255,122,61,.15),0 0 26px rgba(255,122,61,.5);transform:scale(1.1)}
+.node.done .ic{border-color:#2f6b55;background:#10241c}
+@media(max-width:560px){
+ .flow{grid-template-columns:minmax(0,1fr);gap:2px}
+ .rail,.fill{left:33px;top:30px;width:2px;height:auto}
+ .rail{right:auto;bottom:30px;background:repeating-linear-gradient(180deg,#2a3242 0 6px,transparent 6px 10px)}
+ .fill{height:0;width:2px!important;background:linear-gradient(180deg,var(--vio),var(--acc))}
+ .node{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;align-items:center;text-align:left;padding-left:7px}
+ .ic{margin:4px 0}
+}
+.log{margin-top:12px;background:#06070a;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:12.5px;height:142px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
+.log p{margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;animation:in .35s ease}
+.log time{color:#56607180;color:#5d6778;margin-right:8px}
+.k{color:var(--ok)}.w{color:var(--acc)}.b{color:#9d94ff}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}
+.note{font-size:12px;color:#6b7586;margin:10px 2px 0}
+
+/* marquee */
+.mq{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;padding:14px 0}
+.mq div{display:flex;gap:44px;width:max-content;animation:mq 34s linear infinite;color:#7d8798;font:500 15px "Space Grotesk"}
+.mq span::before{content:"◆";color:var(--vio);margin-right:14px;font-size:10px;vertical-align:2px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* proof */
+.proof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
+.proof div{background:var(--bg);padding:30px 22px}
+.proof b{display:block;font:700 clamp(34px,4.6vw,52px)/1 "Space Grotesk";background:linear-gradient(180deg,#fff,#9aa3c7);-webkit-background-clip:text;background-clip:text;color:transparent}
+.proof p{margin:10px 0 0;color:var(--mute);font-size:14px}
+@media(max-width:800px){.proof{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+section{padding:84px 0;position:relative}
+.eb{color:var(--acc);font:600 14px Inter;margin:0 0 10px}
+h2{font-size:clamp(30px,4.4vw,48px);margin-bottom:14px}
+.sub{color:var(--mute);max-width:40em;margin:0 0 40px;font-size:17px}
+
+/* showcases */
+.show{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:24px;padding:32px;margin-bottom:22px;overflow:hidden;isolation:isolate}
+.show::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(420px circle at var(--x,80%) var(--y,0%),rgba(123,108,255,.14),transparent 60%)}
+.show.flip .txt{order:2}
+@media(max-width:940px){.show{grid-template-columns:minmax(0,1fr);padding:22px;gap:24px}.show.flip .txt{order:0}}
+.badge{display:inline-block;font-size:12px;font-weight:600;padding:4px 10px;border-radius:99px;background:rgba(61,220,151,.12);color:var(--ok)}
+.badge.w{background:rgba(255,122,61,.12);color:var(--acc)}
+.badge.n{background:rgba(123,108,255,.14);color:#b3abff}
+.show h3{font-size:clamp(24px,3vw,32px);margin:14px 0 10px}
+.hook{font:600 clamp(17px,2vw,19px)/1.4 "Space Grotesk";color:#fff;margin:0 0 12px;padding-left:14px;border-left:3px solid var(--acc)}
+.desc{color:var(--mute);margin:0}
+.show ul{padding:0;list-style:none;margin:16px 0 0;display:grid;gap:9px}
+.show li{padding-left:22px;position:relative;color:#c6cdd8;font-size:15px}
+.show li::before{content:"";position:absolute;left:0;top:10px;width:10px;height:2px;background:var(--vio)}
+.res{margin-top:16px;padding:12px 14px;border-radius:12px;background:rgba(255,122,61,.07);border:1px solid rgba(255,122,61,.22);font-size:15px;color:#e8d9cf}
+.res b{color:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px;padding:0;list-style:none}
+.chips li{font-size:12px;padding:4px 10px;border-radius:8px;background:var(--bg3);border:1px solid var(--line);color:#b7bfcc}
+.chips li::before{display:none}
+.vis{position:relative}
+.vis video{width:100%;aspect-ratio:16/9;display:block;border-radius:14px;border:1px solid var(--line);background:#000}
+.vis img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
+.trio{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:end}
+.play{position:absolute;left:14px;bottom:14px;display:flex;align-items:center;gap:8px;background:rgba(8,9,12,.85);border:1px solid var(--line);border-radius:99px;padding:6px 14px 6px 6px;font-size:13px}
+.play i{width:28px;height:28px;border-radius:50%;background:var(--acc);display:grid;place-items:center;font-style:normal;color:#140a04;font-size:11px}
+.cap{font-size:12px;color:#6b7586;margin-top:8px}
+
+.vp{position:relative;display:block;width:100%;border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;background:#000;aspect-ratio:16/9;box-shadow:0 24px 50px -30px rgba(0,0,0,.9)}
+.vp video{width:100%;height:100%;object-fit:cover;display:block}
+.vo{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,9,12,0) 45%,rgba(8,9,12,.8));z-index:1;transition:opacity .25s}
+.pb{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:rgba(8,9,12,.65);border:1px solid rgba(255,255,255,.35);z-index:2;display:grid;place-items:center;transition:background .2s,opacity .25s}
+.vp:hover .pb{background:rgba(8,9,12,.85)}
+.pb i{width:0;height:0;border-left:15px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.vt{position:absolute;left:18px;right:18px;bottom:14px;z-index:2;text-align:left;color:#fff;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;transition:opacity .25s}
+.vt b{font:600 16px/1.3 "Space Grotesk"}
+.vt small{color:#aab2c0;font:500 12px "JetBrains Mono";white-space:nowrap}
+.vp.open{cursor:default}
+.vp.open .vo,.vp.open .vt,.vp.open .pb{opacity:0;pointer-events:none}
+
+/* mockups */
+.mock{background:#0b0e14;border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
+.mail .row{display:flex;gap:8px;font-size:13px;color:var(--mute);padding:6px 0;border-bottom:1px solid var(--line)}
+.mail .row b{color:var(--ink);font-weight:500}
+.mail p{font-size:14px;color:#cdd3dd;margin:12px 0}
+.mail mark{background:rgba(123,108,255,.22);color:#fff;border-radius:4px;padding:0 3px}
+.mail .bar{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:12px;color:var(--mute)}
+.mail .send{background:var(--acc);color:#140a04;font-weight:600;border-radius:8px;padding:7px 14px;font-size:13px}
+.chat{display:flex;flex-direction:column;gap:8px;font-family:Cairo,Inter,sans-serif}
+.chat .top{display:flex;align-items:center;gap:10px;padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:4px;font:600 14px Inter}
+.chat .top i{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--vio),var(--blue));display:block}
+.chat .top small{display:block;color:var(--ok);font:400 11px Inter}
+.bub{max-width:82%;padding:8px 12px;border-radius:14px;font-size:14px;line-height:1.5}
+.bub.u{align-self:flex-start;background:#1c2330;border-bottom-left-radius:4px}
+.bub.a{align-self:flex-end;background:#2b2556;border-bottom-right-radius:4px}
+.bub.v{display:flex;align-items:center;gap:8px;font-family:Inter}
+.bub.v .wv{display:flex;gap:2px;align-items:center}
+.bub.v .wv s{display:block;width:3px;background:#9d94ff;border-radius:2px;text-decoration:none}
+.tagq{align-self:center;font:500 11px "JetBrains Mono";color:var(--ok);background:rgba(61,220,151,.08);border:1px solid rgba(61,220,151,.25);border-radius:99px;padding:3px 10px}
+.json{margin-top:10px;font-size:12px;background:#06070a;border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:#aab3c2;white-space:pre;overflow-x:auto}
+.btns{display:flex;gap:6px;align-self:flex-end}
+.btns span{font:600 12px Inter;border:1px solid #3c3570;color:#c9c3ff;border-radius:8px;padding:5px 10px}
+
+
+.pipe{position:relative;background:#0b0e14;border:1px solid var(--line);border-radius:16px;padding:18px 18px 18px 46px;display:grid;gap:12px;box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
+.pipe::before{content:"";position:absolute;left:26px;top:28px;bottom:28px;width:2px;background:repeating-linear-gradient(180deg,#2a3242 0 6px,transparent 6px 10px)}
+.pipe:not(.live)::after{animation-play-state:paused}
+.pipe::after{content:"";position:absolute;left:21px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 14px var(--acc);animation:fall 4.5s ease-in-out infinite}
+@keyframes fall{0%{top:22px;opacity:0}8%{opacity:1}90%{opacity:1}100%{top:calc(100% - 34px);opacity:0}}
+.pipe div{position:relative;background:#121722;border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:14px;color:#d3d9e3}
+.pipe div::before{content:"";position:absolute;left:-25px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:#2a3242;border:2px solid var(--bg2)}
+.pipe div small{display:block;font:500 11px "JetBrains Mono";color:#8f86ff;margin-bottom:1px}
+.pipe div.ai small{color:#9d94ff}.pipe div.code small{color:var(--ok)}.pipe div.hum small{color:var(--acc)}
+.bnote{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:-16px 0 32px}
+
+/* how */
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.how div{background:var(--bg2);padding:24px}
+.how b{display:block;font:600 18px "Space Grotesk";margin-bottom:6px}
+.how p{margin:0;color:var(--mute);font-size:14.5px}
+@media(max-width:900px){.how{grid-template-columns:minmax(0,1fr)}}
+
+.rv{opacity:0;transform:translateY(16px);transition:opacity .45s ease-out,transform .45s ease-out}
+.proof .rv:nth-child(2){transition-delay:.05s}.proof .rv:nth-child(3){transition-delay:.1s}.proof .rv:nth-child(4){transition-delay:.15s}
+.show .vis.rv{transform:translateX(20px);transition-delay:.06s}
+.show.flip .vis.rv{transform:translateX(-20px)}
+.rv.in{opacity:1;transform:none!important}
+
+.cta{text-align:center;overflow:hidden}
+.cta::before{content:"";position:absolute;left:50%;top:0;width:900px;height:420px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(123,108,255,.22),transparent);pointer-events:none}
+.cta h2{font-size:clamp(34px,5vw,58px);position:relative}
+.cta .sub{margin:0 auto;position:relative}
+.cta .acts{justify-content:center;margin-top:28px;opacity:1;animation:none;position:relative}
+footer{padding:28px 0;color:#6b7586;font-size:13px;text-align:center;border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}h1 .l,.kick,.rot,.acts,.sys{opacity:1;transform:none}.rv{opacity:1;transform:none}}
+</style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
 
-<header class="nav">
-  <div class="wrap">
-    <a class="brand" href="#top">Yahia Elezaby <span>· ordàro</span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
-    <ul id="menu">
-      <li><a href="#work">Work</a></li>
-      <li><a href="#how">How I build</a></li>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#contact">Contact</a></li>
-      <li><a class="btn btn-primary btn-sm" href="Yahia-Elezaby-CV.pdf" target="_blank" rel="noopener">View CV</a></li>
-    </ul>
-  </div>
-</header>
+<nav><div class="wrap">
+  <b>Yahia Elezaby<span>.</span></b>
+  <ul>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#building">Building now</a></li>
+    <li><a href="#how">How I build</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a class="btn p" href="Yahia-Elezaby-CV.pdf">View CV</a></li>
+  </ul>
+</div></nav>
 
-<main id="main">
-  <div id="top" class="hero">
-    <div class="wrap">
-      <p class="eyebrow">AI automation builder · Port Said, Egypt · open to remote roles and projects</p>
-      <h1>I build automation systems that <em>don't drop</em> orders, prices or leads.</h1>
-      <p class="lead">n8n, Supabase/Postgres, WhatsApp and Telegram. The AI handles the language; the database makes the decisions. Every system ships with validation, duplicate protection, monitoring, alerts and backups.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="#work">See my work</a>
-        <a class="btn btn-ghost" href="Yahia-Elezaby-CV.pdf" target="_blank" rel="noopener">View CV</a>
-        <a class="btn btn-ghost" href="Yahia-Elezaby-CV.pdf" download>Download CV (PDF)</a>
-        <a class="btn btn-ghost" href="mailto:yahiaelezaby528@gmail.com">Email me</a>
-      </div>
-      <div class="proof" role="list">
-        <div role="listitem"><b>200 / 0</b><span>orders in one hour at up to 15 per second, with 0 lost and 0 duplicates</span></div>
-        <div role="listitem"><b>3</b><span>restaurant clients in Port Said on my ordering and kitchen-screen system</span></div>
-        <div role="listitem"><b>15 / 15</b><span>checks passed in a live security retest, plus 351 automated tests</span></div>
-        <div role="listitem"><b>98 / 100</b><span>real leads passed the filter in my AI outreach pipeline test</span></div>
-      </div>
+<header class="hero"><div class="wrap">
+  <div>
+    <span class="tag"><i></i>Available for remote roles and projects</span>
+    <h1><span class="l">200 orders. One hour.</span><span class="l">Zero lost.</span></h1>
+    <p class="kick">That's not a promise. <b>It's a load test</b> I ran on my own ordering system.</p>
+    <p class="rot">I build n8n automations that never drop <span id="rot">an order</span>.</p>
+    <div class="acts">
+      <a class="btn p" href="#work">See the systems ↓</a>
+      <a class="btn" href="Yahia-Elezaby-CV.pdf">View CV</a>
+      <a class="btn" href="Yahia-Elezaby-CV.pdf">Download CV</a>
     </div>
   </div>
 
-  <section id="work">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Selected work</p>
-        <h2>Systems I've built</h2>
-        <p>Each project says honestly where it stands: with clients, working, a prototype, or still in development. Names and numbers in screenshots are sample data.</p>
-      </div>
-
-      <article class="feature" aria-labelledby="kds-title">
-        <div>
-          <span class="badge ok">3 restaurant clients · handover in progress</span>
-          <h3 id="kds-title">ordàro KDS: online ordering and kitchen screens for restaurants</h3>
-          <p class="sub">A complete system that replaces phone and WhatsApp orders. Each restaurant gets its own separate copy: database, workflows and repository.</p>
-          <ul class="points">
-            <li><b>Customer side:</b> a web menu with sizes, add-ons, discounts and delivery zones, cash, InstaPay or wallet payment, and a tracking link that also takes complaints.</li>
-            <li><b>Staff screens:</b> the kitchen confirms orders with sound and push alerts, assigns a driver whose number reaches the customer on WhatsApp, and searches by phone. The manager edits prices, availability and zones; drivers use a PIN screen. All install as apps.</li>
-            <li><b>Security:</b> required bot check, signed orders, rate limits per IP and phone, prices calculated in Postgres, bcrypt with lockout, row-level security on every table, an audit log and 90-day data deletion.</li>
-            <li><b>Operations:</b> a watchdog every 10 minutes for offline screens, late orders, database outages and odd logins, a nightly sales report on Telegram and an encrypted daily backup.</li>
-          </ul>
-          <ul class="chips" aria-label="Stack">
-            <li>n8n (self-hosted)</li><li>Supabase / Postgres</li><li>Cloudflare Workers</li><li>Turnstile</li><li>WhatsApp</li><li>Telegram</li><li>GitHub</li>
-          </ul>
-        </div>
-        <div class="shots">
-          <figure class="wide">
-            <img src="assets/img/kds-kitchen.jpg" width="1200" height="900" alt="Kitchen screen showing two new orders with items, payment method, a returning-customer mark and a confirm button" loading="lazy" decoding="async">
-            <figcaption>Kitchen screen (sample data)</figcaption>
-          </figure>
-          <figure class="phone">
-            <img src="assets/img/kds-menu.jpg" width="500" height="900" alt="Customer menu on a phone, with the restaurant name and photos blurred" loading="lazy" decoding="async">
-            <figcaption>Customer menu (client details blurred)</figcaption>
-          </figure>
-          <figure class="phone">
-            <img src="assets/img/kds-driver.jpg" width="450" height="974" alt="Driver screen listing ready orders with address, call button and cash to collect" loading="lazy" decoding="async">
-            <figcaption>Driver screen (sample data)</figcaption>
-          </figure>
-        </div>
-      </article>
-
-      <div class="grid" style="margin-top:18px">
-        <article class="card">
-          <a class="media" href="walkthroughs/telegram-ordering.html" aria-label="Watch the restaurant ordering walkthrough">
-            <img src="assets/media/telegram-poster.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
-            <span class="play">Watch the 90-second walkthrough</span>
-          </a>
-          <div class="body">
-            <div class="top"><span class="badge warn">Pitch build · not deployed</span></div>
-            <h3>Restaurant web ordering with Telegram staff confirmation</h3>
-            <p>Customers order from a web menu; each order reaches the staff's Telegram group with confirm, cancel, WhatsApp and call buttons.</p>
-            <p class="result"><b>Load test:</b> 200 orders in one hour through the live site, bursts of 15/s, 0 lost, 0 duplicates, 0 failed runs, 0.63 s median reply.</p>
-            <details>
-              <summary>How it works</summary>
-              <ol>
-                <li>An API-key webhook receives the cart and runs 12 checks, each with a clear Arabic error message.</li>
-                <li>A Postgres function prices the order from the menu table, checks hours and sold-out items, and ignores duplicates.</li>
-                <li>Button presses are checked in the database: who can press and which status change is allowed.</li>
-                <li>A watchdog every 10 minutes resends, reminds and escalates; every night it sends a report and backs up to R2.</li>
-              </ol>
-            </details>
-            <div class="links"><a href="walkthroughs/telegram-ordering.html">Open walkthrough →</a></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <a class="media" href="walkthroughs/reply-classifier.html" aria-label="Watch the reply classifier walkthrough">
-            <img src="assets/media/classifier-poster.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
-            <span class="play">Watch the 75-second walkthrough</span>
-          </a>
-          <div class="body">
-            <div class="top"><span class="badge ok">Working</span></div>
-            <h3>AI reply classifier for outreach</h3>
-            <p>Reads replies to cold outreach, decides what each one means, and moves the lead to the right next step in a Notion CRM.</p>
-            <p class="result"><b>Three outcomes, each with an action:</b> interested gets a booking link, not interested is dropped, unclear waits for a human.</p>
-            <details>
-              <summary>How it works</summary>
-              <ol>
-                <li>A Gmail trigger catches replies to the campaign only.</li>
-                <li>The workflow finds the lead in Notion by email address.</li>
-                <li>Claude Haiku returns strict JSON: intent, confidence and urgency.</li>
-                <li>Plain routing updates the CRM and sends the booking email to interested leads.</li>
-              </ol>
-            </details>
-            <div class="links"><a href="walkthroughs/reply-classifier.html">Open walkthrough →</a></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="media"><img src="assets/img/invoice-reader.jpg" width="1200" height="675" alt="An invoice photo next to the extracted fields, with a warning that the total doesn't add up" loading="lazy" decoding="async"></div>
-          <div class="body">
-            <div class="top"><span class="badge">Tested on sample invoices</span></div>
-            <h3>Invoice reader: photo or PDF to Google Sheets</h3>
-            <p>Upload an invoice photo or PDF from a form. The system extracts supplier, tax number, invoice number, date, amounts and currency into a sheet.</p>
-            <p class="result"><b>Built-in check:</b> if the total doesn't equal subtotal plus tax, the invoice is saved as "needs review" instead of passing silently.</p>
-            <ul class="chips" aria-label="Stack"><li>n8n</li><li>AI document extraction</li><li>Google Sheets</li></ul>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="body">
-            <div class="top"><span class="badge ok">Working</span></div>
-            <h3>AI cold-email writer</h3>
-            <p>Reads each prospect's website and writes a short email that mentions something real from it, with a human click before anything is sent.</p>
-            <p class="result"><b>Test run:</b> 100 real leads in, 98 passed the filter, emails written with rules for 7 region groups.</p>
-            <details>
-              <summary>How it works</summary>
-              <ol>
-                <li>A new Apollo export in a Drive folder starts the workflow; leads without an email or website are dropped.</li>
-                <li>An LLM picks the pages worth reading (About, Menu, Contact), which are fetched and turned into Markdown.</li>
-                <li>A second LLM writes the email as JSON: under 110 words, banned phrases, no made-up facts.</li>
-                <li>Drafts go to a sheet; an Apps Script sends each one from Gmail when I pick "send".</li>
-              </ol>
-            </details>
-            <ul class="chips" aria-label="Stack"><li>n8n</li><li>Claude</li><li>OpenRouter</li><li>Apps Script</li><li>Gmail API</li></ul>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="body">
-            <div class="top"><span class="badge warn">Prototype · in testing</span></div>
-            <h3>Real-estate lead qualification bot</h3>
-            <p>A Telegram bot that talks to buyers in Egyptian Arabic and passes the serious ones to sales.</p>
-            <p class="result"><b>7 fields per lead:</b> property type, purpose, budget, timeline, financing and more, scored by rules the client edits in a sheet.</p>
-            <details>
-              <summary>How it works</summary>
-              <ol>
-                <li>The AI collects the 7 fields in a natural conversation.</li>
-                <li>Scoring rules come from a Google Sheet the developer can edit.</li>
-                <li>Qualified leads go to sales agents by round-robin.</li>
-                <li>Questions about projects are answered from the developer's own PDFs through RAG on pgvector.</li>
-              </ol>
-            </details>
-            <ul class="chips" aria-label="Stack"><li>n8n</li><li>Telegram</li><li>Supabase pgvector</li><li>Google Sheets</li></ul>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="body">
-            <div class="top"><span class="badge warn">In development</span></div>
-            <h3>OrderFlow AI: WhatsApp ordering in Gulf Arabic</h3>
-            <p>Customers order on the official WhatsApp Cloud API, in text or voice notes. One AI step turns the message into JSON; every item is checked against the menu table.</p>
-            <p class="result"><b>The rule:</b> the total always comes from the database, never from the AI, and the order is saved before the customer confirms with buttons.</p>
-            <ul class="chips" aria-label="Stack"><li>n8n</li><li>WhatsApp Cloud API</li><li>Supabase</li><li>OpenRouter</li></ul>
-          </div>
-        </article>
-      </div>
+  <div class="sys" aria-label="Animated example of an order moving through the system">
+    <header><span class="mono">ordàro · live order flow</span><span class="mono" id="cnt">order #1041</span></header>
+    <div class="flow">
+      <div class="rail"></div><div class="fill" id="fill"></div>
+      <div class="node"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 4 3 11l6 2 2 6 3-4 5 4z"/></svg></div><div><b>Customer order</b>Telegram / web menu</div></div>
+      <div class="node"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div><div><b>12 checks</b>bot check, limits, duplicates</div></div>
+      <div class="node"><div class="ic">n8n</div><div><b>Workflow</b>routes the order</div></div>
+      <div class="node"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div><div><b>Postgres</b>prices the order</div></div>
+      <div class="node"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><div><b>Kitchen screen</b>confirm + driver</div></div>
     </div>
-  </section>
-
-  <section id="how">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">How I build</p>
-        <h2>The parts most demos skip</h2>
-        <p>A workflow that works once on a test message is easy. These are what keep it working with real customers when nobody is watching.</p>
-      </div>
-      <div class="principles">
-        <div><h3>Check before saving</h3><p>Every input is validated, and the customer gets a clear message saying what to fix.</p></div>
-        <div><h3>Never save twice</h3><p>Webhooks retry. Each order or message carries an ID, so a repeat is ignored.</p></div>
-        <div><h3>Numbers from the database</h3><p>Prices and totals are calculated in Postgres. The AI never invents a price.</p></div>
-        <div><h3>Know when it breaks</h3><p>An error workflow sends the failed node, the error and a link to the run on Telegram.</p></div>
-        <div><h3>Watch the stuck cases</h3><p>Scheduled checks find orders nobody confirmed and messages that never arrived.</p></div>
-        <div><h3>Back up and test under load</h3><p>Data is backed up every night, and I load-test before a client relies on the system.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="services">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Services</p>
-        <h2>What I can build for you</h2>
-        <p>Focused systems, each solving one problem that costs a business time or money every month.</p>
-      </div>
-      <div class="services">
-        <article><h3>Ordering and booking</h3><p>Orders from a web menu, WhatsApp or Telegram, straight to your staff, with prices from your own menu.</p>
-          <ul><li>Automatic totals and duplicate protection</li><li>Staff screens or one-tap Telegram confirmation</li><li>Menu and prices you edit yourself</li><li>Nightly sales report</li></ul></article>
-        <article><h3>AI agents and lead pipelines</h3><p>Agents that read, classify and act, with a human step where it matters.</p>
-          <ul><li>Lead capture, scoring and follow-up</li><li>Email and document reading into your CRM or sheets</li><li>Answers from your own documents (RAG)</li><li>Approval steps before anything is sent</li></ul></article>
-        <article><h3>Monitoring and maintenance</h3><p>Keeping existing n8n systems healthy so problems are found before customers notice.</p>
-          <ul><li>Error alerts with the failed step and a link</li><li>Watchdogs for stuck or late work</li><li>Backups and change history on GitHub</li><li>Monthly check and fixes</li></ul></article>
-      </div>
-      <ul class="chips" style="margin-top:26px" aria-label="Tools I work with">
-        <li>n8n</li><li>Supabase / Postgres</li><li>pgvector</li><li>Redis</li><li>WhatsApp Cloud API</li><li>Telegram Bot API</li><li>Claude</li><li>OpenAI</li><li>OpenRouter</li><li>Gmail API</li><li>Google Sheets</li><li>Notion</li><li>Cloudflare</li><li>Docker</li><li>GitHub</li><li>JavaScript</li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="wrap">
-      <div class="contact-box">
-        <div>
-          <h2>Let's build something that keeps working.</h2>
-          <p>Tell me where your business loses time or orders, or what your team needs automated. I'll tell you honestly whether automation is worth it.</p>
-          <div class="actions" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:22px">
-            <a class="btn btn-primary" href="https://calendar.app.google/wBZazmrXCaq9r8Eu9" target="_blank" rel="noopener">Book a 15-minute call</a>
-            <a class="btn btn-ghost" href="Yahia-Elezaby-CV.pdf" target="_blank" rel="noopener">View CV</a>
-            <a class="btn btn-ghost" href="Yahia-Elezaby-CV.pdf" download>Download CV</a>
-          </div>
-        </div>
-        <ul class="contact-list">
-          <li><span>Email</span><a href="mailto:yahiaelezaby528@gmail.com">yahiaelezaby528@gmail.com</a></li>
-          <li><span>Phone</span><a href="tel:+201287609674">+20 128 760 9674</a></li>
-          <li><span>Languages</span>Arabic (native) · English (professional)</li>
-          <li><span>Based in</span>Port Said, Egypt · remote</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <span>Yahia Elezaby — AI Automation Builder · Co-founder, ordàro</span>
-    <a href="#top">Back to top ↑</a>
+    <div class="log mono" id="log"></div>
+    <p class="note">Sample data, replaying how the real system handles an order.</p>
   </div>
-</footer>
+</div></header>
+
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<div class="proof">
+  <div class="rv"><b data-n="200">0</b><p>orders in one hour, bursts of 15 per second</p></div>
+  <div class="rv"><b data-n="0">0</b><p>lost and 0 duplicated in that test</p></div>
+  <div class="rv"><b data-n="3">0</b><p>restaurant clients on my kitchen-screen system</p></div>
+  <div class="rv"><b data-n="351">0</b><p>automated tests, plus 15 of 15 live security checks</p></div>
+</div>
+
+<section id="work"><div class="wrap">
+  <p class="eb rv">Selected work</p>
+  <h2 class="rv">Seven systems. Each one solves a problem that costs money every month.</h2>
+  <p class="sub rv">Every project says honestly where it stands: with clients, working, a prototype or still in development. Names and numbers in screenshots are sample data.</p>
+  <div id="shows"></div>
+</div></section>
+
+
+<section id="building" style="padding-top:0"><div class="wrap">
+  <p class="eb rv" style="margin-bottom:24px">Building now</p>
+  <div id="build"></div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <p class="eb rv">How I build</p>
+  <h2 class="rv">The parts most demos skip.</h2>
+  <p class="sub rv">A workflow that works once on a test message is easy. These keep it working with real customers when nobody is watching.</p>
+  <div class="how rv">
+    <div><b>Check before saving</b><p>Every input is validated, and the customer gets a clear message saying what to fix.</p></div>
+    <div><b>Never save twice</b><p>Webhooks retry. Each order carries an ID, so a repeat is ignored.</p></div>
+    <div><b>Numbers from the database</b><p>Prices and totals come from Postgres. The AI never invents a price.</p></div>
+    <div><b>Know when it breaks</b><p>Errors arrive on Telegram with the failed step and a link to the run.</p></div>
+    <div><b>Watch the stuck cases</b><p>Scheduled checks find orders nobody confirmed and messages that never arrived.</p></div>
+    <div><b>Back up and load-test</b><p>Nightly backups, and a load test before a client relies on the system.</p></div>
+  </div>
+</div></section>
+
+<section class="cta" id="contact"><div class="wrap">
+  <h2 class="rv">Where is your business<br>losing orders right now?</h2>
+  <p class="sub rv">Tell me, and I'll tell you honestly whether automation is worth it. Email yahiaelezaby528@gmail.com or call +20 128 760 9674.</p>
+  <div class="acts">
+    <a class="btn p" href="https://calendar.app.google/wBZazmrXCaq9r8Eu9">Book a 15-minute call</a>
+    <a class="btn" href="Yahia-Elezaby-CV.pdf">View CV</a>
+    <a class="btn" href="Yahia-Elezaby-CV.pdf">Download CV</a>
+  </div>
+</div></section>
+<footer>Yahia Elezaby · ordàro · Port Said, Egypt · Arabic (native), English (professional)</footer>
 
 <script>
-  (function () {
-    var btn = document.querySelector('.menu-btn'), menu = document.getElementById('menu');
-    if (!btn || !menu) return;
-    btn.addEventListener('click', function () {
-      var open = menu.classList.toggle('open');
-      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-    menu.addEventListener('click', function (e) {
-      if (e.target.tagName === 'A') { menu.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
-    });
-  })();
+{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const vid=(p,m,t,d)=>'<div class="vp" role="button" tabindex="0" aria-label="Play video: '+t+'"><video muted playsinline preload="none" poster="'+p+'" src="'+m+'"></video><span class="vo"></span><span class="pb"><i></i></span><span class="vt"><b>'+t+'</b><small>'+d+'</small></span></div>';
+const P=[
+ {b:'ok',bt:'3 restaurant clients · handover in progress',t:'ordàro KDS: online ordering and kitchen screens',h:'Phone orders get lost in the rush. These never do.',d:'A complete system that replaces phone and WhatsApp orders. Each restaurant gets its own database, workflows and repository.',li:['Web menu with sizes, add-ons, discounts, delivery zones and a tracking link','Kitchen, manager and driver screens that install as apps, with sound alerts','Prices calculated in Postgres, signed orders, row-level security on every table','Watchdog every 10 minutes, nightly sales report and encrypted daily backup'],r:'<b>15 of 15</b> checks passed in a live security retest, plus 351 automated tests',c:['n8n','Supabase / Postgres','Cloudflare Workers','Turnstile','WhatsApp','Telegram'],v:'<div class="trio"><img src="img/kds-kitchen.jpg" width="1200" height="900" alt="Kitchen screen with new orders" loading="lazy"><img src="img/kds-menu.jpg" width="500" height="900" alt="Customer menu with client details blurred" loading="lazy"><img src="img/kds-driver.jpg" width="450" height="974" alt="Driver screen" loading="lazy"></div><p class="cap">Kitchen, customer menu (client blurred) and driver screens. Sample data.</p>'},
+ {b:'w',bt:'Pitch build · not deployed',t:'Web ordering with Telegram staff confirmation',h:'Your staff already live in Telegram. Now the orders do too.',d:'Customers order from a web menu, and each order lands in the staff\'s Telegram group with confirm, cancel, WhatsApp and call buttons.',li:['An API-key webhook runs 12 checks, each with a clear Arabic error message','A Postgres function prices the order, checks hours and sold-out items, and ignores duplicates','Button presses are checked in the database: who can press and which change is allowed','A watchdog resends, reminds and escalates, with a nightly report and backup'],r:'<b>200 orders in one hour</b>, bursts of 15/s, 0 lost, 0 duplicates, 0.63 s median reply',c:['n8n','Postgres','Telegram Bot API','Cloudflare R2'],v:vid('img/telegram-poster-t.jpg','media/telegram-trailer.mp4','Restaurant ordering, in 20 seconds','0:20')},
+ {b:'ok',bt:'Working',t:'AI reply classifier for outreach',h:'Every reply sorted, tagged and answered before you finish your coffee.',d:'Reads replies to cold outreach, decides what each one means, and moves the lead to the right next step in a Notion CRM.',li:['A Gmail trigger catches replies to the campaign only','The workflow finds the lead in Notion by email address','Claude Haiku returns strict JSON: intent, confidence and urgency','Interested leads get the booking link; unclear ones wait for a human'],r:'<b>3 outcomes</b>, each with its own automatic next step',c:['n8n','Gmail','Claude','Notion'],v:vid('img/classifier-poster-t.jpg','media/classifier-trailer.mp4','AI reply classifier, in 16 seconds','0:16')},
+ {b:'ok',bt:'Working',t:'AI cold-email writer',h:'Cold emails that sound like you actually read their website. Because the AI did.',d:'Reads each prospect\'s site and writes a short email that mentions something real from it, with a human click before anything is sent.',li:['A new Apollo export in a Drive folder starts the workflow','An LLM picks the pages worth reading and turns them into Markdown','A second LLM writes the email as JSON: under 110 words, no made-up facts','Drafts go to a sheet; nothing sends until I pick "send"'],r:'<b>98 of 100</b> real leads passed the filter, with rules for 7 region groups',c:['n8n','Claude','OpenRouter','Apps Script','Gmail API'],v:'<div class="mock mail"><div class="row">To <b>owner@restaurant-example.com</b></div><div class="row">Subject <b>Your new Friday brunch menu</b></div><p>Hi Sara, I saw you just added <mark>a Friday brunch menu with 14 dishes</mark>. Weekend rush is when phone orders get missed most…</p><div class="bar"><span>Draft · waiting for approval</span><span class="send">Send</span></div></div><p class="cap">Sample draft.</p>'},
+ {b:'n',bt:'Tested on sample invoices',t:'Invoice reader: photo or PDF to Google Sheets',h:'Snap the invoice. The sheet fills itself and flags the maths that doesn\'t add up.',d:'Upload a photo or PDF from a form. The system extracts supplier, tax number, invoice number, date, amounts and currency into a sheet.',li:['AI document extraction into fixed fields','Every invoice lands as one clean row','If the total doesn\'t equal subtotal plus tax, it is saved as "needs review"'],r:'<b>Built-in check:</b> wrong totals never pass silently',c:['n8n','AI extraction','Google Sheets'],v:'<img src="img/invoice-reader.jpg" width="1200" height="675" alt="Invoice next to extracted fields with a total warning" loading="lazy">'},
+ {b:'w',bt:'Prototype · in testing',t:'Real-estate lead qualification bot',h:'Talks to buyers in Egyptian Arabic. Sends sales only the serious ones.',d:'A Telegram bot that qualifies buyers in a natural conversation and passes the ready ones to the sales team.',li:['Collects 7 fields: type, purpose, budget, timeline, financing and more','Scoring rules live in a Google Sheet the developer edits','Qualified leads go to sales agents by round-robin','Answers project questions from the developer\'s own PDFs (RAG on pgvector)'],r:'<b>7 fields per lead</b>, scored by rules the client controls',c:['n8n','Telegram','Supabase pgvector','Google Sheets'],v:'<div class="mock chat" dir="rtl"><div class="top" dir="ltr"><i></i><div>Sales assistant<small>online</small></div></div><div class="bub u">عايز شقة في التجمع، ميزانيتي حوالي ٤ مليون</div><div class="bub a">تمام! هتكون للسكن ولا استثمار؟ ومحتاج تستلم امتى تقريبا؟</div><div class="bub u">سكن، خلال سنة، وهدفع كاش</div><span class="tagq" dir="ltr">score 86 · sent to sales</span></div><p class="cap">Sample conversation.</p>'},
+ {b:'w',bt:'In development',t:'OrderFlow AI: WhatsApp ordering in Gulf Arabic',h:'Order by voice note on WhatsApp. The AI listens; the database does the maths.',d:'Customers order on the official WhatsApp Cloud API in text or voice. One AI step turns the message into JSON, and every item is checked against the menu table.',li:['Voice notes and text in Gulf Arabic','Every item matched to the menu table, never guessed','The order is saved before the customer confirms with buttons'],r:'<b>The rule:</b> the total always comes from the database, never from the AI',c:['n8n','WhatsApp Cloud API','Supabase','OpenRouter'],v:'<div class="mock chat"><div class="top"><i></i><div>Restaurant ordering<small>WhatsApp</small></div></div><div class="bub u v">▶ <span class="wv">'+[8,14,6,18,10,16,7,12,15,9,13,6].map(h=>'<s style="height:'+h+'px"></s>').join('')+'</span> 0:07</div><div class="json">{ "items":[{"name":"Chicken mandi","qty":2}],\n  "total_from_db": 96, "currency":"SAR" }</div><div class="bub a" dir="rtl">طلبك: ٢ مندي دجاج، المجموع ٩٦ ريال. نأكد؟</div><div class="btns"><span>Confirm</span><span>Edit</span></div></div><p class="cap">Sample order.</p>'}
+];
+document.getElementById('shows').innerHTML=P.map((p,i)=>'<article class="show'+(i%2?' flip':'')+'"><div class="txt rv"><span class="badge '+p.b+'">'+p.bt+'</span><h3>'+p.t+'</h3><p class="hook">'+p.h+'</p><p class="desc">'+p.d+'</p><ul>'+p.li.map(x=>'<li>'+x+'</li>').join('')+'</ul><div class="res">'+p.r+'</div><ul class="chips">'+p.c.map(x=>'<li>'+x+'</li>').join('')+'</ul></div><div class="vis rv">'+p.v+'</div></article>').join('');
+
+
+const Q=[
+ {t:'WhatsApp booking bot',h:'Bookings at midnight and on holidays, and never a wrong price.',d:'Customers book on WhatsApp. The AI understands the message; the code checks prices and free slots before anyone gets a reply.',s:[['trigger','New WhatsApp message'],['ai','Claude turns it into JSON'],['code','Price and free slots checked'],['hum','Customer says yes'],['app','Row in the sheet + Telegram alert']],c:['n8n','WhatsApp Cloud API','Claude','Google Sheets','Telegram']},
+ {t:'WhatsApp AI sales assistant',h:'Replies in seconds, suggests a swap when an item is sold out, and never invents a price.',d:'An AI agent with memory for each number sells from the catalog. The code reprices every order from the sheet before it is saved.',s:[['trigger','New WhatsApp message'],['ai','AI agent: catalog + policies tools'],['code','Order repriced from the sheet'],['app','Saved to Orders + Telegram']],c:['n8n','AI Agent','WhatsApp','Google Sheets']},
+ {t:'Human and AI handover',h:'The angry customer always reaches a person.',d:'The AI answers from company policies. The code decides when a human takes over, and staff reply straight from Telegram.',s:[['trigger','WhatsApp message'],['code','Code decides: AI or human'],['ai','AI answers from policies'],['hum','Staff reply from Telegram'],['app','/done hands it back to the AI']],c:['n8n','WhatsApp','Telegram','Claude']},
+ {t:'One inbox for WhatsApp, Messenger and Instagram',h:'No customer forgotten, and no two agents answering the same one.',d:'Every channel lands in one inbox, in one format, assigned to the same agent as before or the least busy one.',s:[['trigger','Message on any channel'],['code','One shared format'],['code','Same agent, or the least busy'],['app','Inbox row + alert']],c:['n8n','WhatsApp','Meta Graph API','Postgres']},
+ {t:'Speed-to-lead alert',h:'The manager knows before the lead walks to a competitor.',d:'Every 10 minutes in working hours, any lead still marked New after 15 minutes goes to the manager on Slack, once.',s:[['trigger','Every 10 minutes, working hours'],['code','Leads still New after 15 min'],['code','Alert only once per lead'],['app','Message to the manager on Slack']],c:['n8n','Schedule','Google Sheets','Slack']},
+ {t:'Support inbox triage',h:'Every support email becomes a ticket with a team and a deadline.',d:'The AI classifies each email and sets its priority. Plain rules pick the team and the reply deadline.',s:[['trigger','New email to support@'],['ai','AI: category + priority'],['code','Rules: team + reply deadline'],['app','Ticket created + team alerted']],c:['n8n','Gmail','Claude','Google Sheets','Slack']},
+ {t:'AI chatbot from company files (RAG)',h:'Answers customers only from your own prices, FAQ and policies.',d:'The company uploads its files once. The bot answers from them, and says so when the answer isn\'t there.',s:[['trigger','Website chat or file upload'],['code','Files split and indexed'],['ai','Answer from the files only'],['app','Reply in the chat']],c:['n8n','pgvector','Claude','Supabase']},
+ {t:'Proposal, contract and e-signature',h:'A quote in a minute, and the numbers are never wrong.',d:'Prices come from the price list, the AI writes only the description, and big discounts stop for approval.',s:[['trigger','"New quote" form'],['code','Prices from the price list'],['ai','Claude writes the description'],['hum','Big discount? Ask first'],['app','PDF, e-signature, Telegram updates']],c:['n8n','Claude','PDF.co','E-signature','Telegram']},
+ {t:'CV screening',h:'HR reads 5 CVs instead of 300, with the evidence quoted.',d:'Claude matches each requirement and quotes the line that proves it. The code checks the quote is real and calculates the score.',s:[['trigger','New job application'],['ai','Claude matches and quotes evidence'],['code','Quote verified, score calculated'],['app','Sheet + Telegram for strong ones']],c:['n8n','Claude','PDF parsing','Google Sheets','Telegram']},
+ {t:'Overdue invoice collection',h:'Late invoices chased politely, without nagging anyone in a dispute.',d:'A ladder of reminders at 3, 14 and 30 days, then escalation at 45. One email per customer with all their invoices.',s:[['trigger','Weekdays at 9 AM'],['code','Overdue invoices by step'],['code','Skip disputes and promised dates'],['app','One email per customer, escalate at 45 days']],c:['n8n','Schedule','Gmail','Postgres']}
+];
+const lab={trigger:'TRIGGER',ai:'AI',code:'CODE',hum:'HUMAN',app:'ACTION'};
+document.getElementById('build').innerHTML=Q.map((p,i)=>'<article class="show'+(i%2?'':' flip')+'"><div class="txt rv"><span class="badge n">Building now</span><h3>'+p.t+'</h3><p class="hook">'+p.h+'</p><p class="desc">'+p.d+'</p><ul class="chips">'+p.c.map(x=>'<li>'+x+'</li>').join('')+'</ul></div><div class="vis rv"><div class="pipe">'+p.s.map(x=>'<div class="'+x[0]+'"><small>'+lab[x[0]]+'</small>'+x[1]+'</div>').join('')+'</div></div></article>').join('');
+
+document.querySelectorAll('.vp').forEach(b=>{const v=b.querySelector('video');const open=()=>{if(b.classList.contains('open'))return;b.classList.add('open');v.controls=true;v.play().catch(()=>{})};b.addEventListener('click',open);b.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}})});
+const st=['n8n','Supabase','Postgres','pgvector','WhatsApp Cloud API','Telegram Bot API','Claude','OpenAI','OpenRouter','Gmail API','Google Sheets','Notion','Cloudflare','Docker','GitHub','JavaScript'];
+document.getElementById('mq').innerHTML=st.concat(st).map(s=>'<span>'+s+'</span>').join('');
+
+const words=['an order','a lead','an invoice','a message','a payment'];let w=0;const rot=document.getElementById('rot');
+if(!reduce)setInterval(()=>{rot.classList.add('out');setTimeout(()=>{w=(w+1)%words.length;rot.textContent=words[w];rot.classList.remove('out')},300)},2200);
+
+const nodes=[...document.querySelectorAll('.node')],fill=document.getElementById('fill'),log=document.getElementById('log'),cnt=document.getElementById('cnt');
+const steps=[['b','POST /order  2× shawarma, 1× fries'],['k','✓ 12/12 checks passed  (turnstile, rate limit, dedupe)'],['b','n8n → workflow "new-order" started'],['k','✓ price_order() = 245 EGP  (from menu table)'],['w','🔔 kitchen confirmed · driver assigned · WhatsApp sent']];
+let id=1041,i=0;
+const add=(c,s)=>{const p=document.createElement('p');p.innerHTML='<time>'+new Date().toTimeString().slice(0,8)+'</time><span class="'+c+'"></span>';p.lastChild.textContent=s;log.append(p);while(log.children.length>7)log.firstChild.remove()};
+const setFill=k=>{const f=k/(nodes.length-1);if(innerWidth<=560){fill.style.height='calc((100% - 60px)*'+f+')'}else{fill.style.width='calc(80%*'+f+')';fill.style.height=''}};
+const tick=()=>{nodes.forEach((n,j)=>{n.classList.toggle('on',j===i);n.classList.toggle('done',j<i)});setFill(i);add(steps[i][0],steps[i][1]);i++;
+ if(i<nodes.length)setTimeout(tick,1100);else setTimeout(()=>{i=0;id++;cnt.textContent='order #'+id;nodes.forEach(n=>n.classList.remove('on','done'));setFill(0);setTimeout(tick,500)},1800)};
+if(reduce){nodes.forEach(n=>n.classList.add('done'));steps.forEach(s=>add(s[0],s[1]))}else setTimeout(tick,900);
+addEventListener('resize',()=>setFill(Math.max(0,i-1)));
+
+const count=el=>{const n=+el.dataset.n,s=performance.now();const f=now=>{const p=Math.min(1,(now-s)/1300);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};reduce?el.textContent=n:requestAnimationFrame(f)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(count);io.unobserve(e.target)}}),{threshold:.05,rootMargin:'0px 0px -5% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+if(matchMedia('(hover:hover)').matches)document.querySelectorAll('.show').forEach(s=>{let q=0;s.addEventListener('pointermove',e=>{if(q)return;q=requestAnimationFrame(()=>{q=0;const r=s.getBoundingClientRect();s.style.setProperty('--x',(e.clientX-r.left)+'px');s.style.setProperty('--y',(e.clientY-r.top)+'px')})})});
+const po=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('live',e.isIntersecting)));document.querySelectorAll('.pipe').forEach(p=>po.observe(p));
+}
 </script>
 </body>
 </html>
