@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yahia Elezaby — AI Automation Builder (n8n, Supabase, AI agents)</title>
+<meta name="description" content="I build n8n automation systems that don't drop orders, prices or leads: restaurant ordering platforms, AI agents, WhatsApp and Telegram bots, with validation, monitoring and backups built in.">
+<meta name="theme-color" content="#0f1420">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yahia Elezaby — AI Automation Builder">
+<meta property="og:description" content="n8n, Supabase/Postgres, WhatsApp and Telegram systems that don't drop orders, prices or leads.">
+<meta property="og:image" content="https://yehyaelezaby24-maker.github.io/portfolio/assets/img/kds-kitchen.jpg">
+<link rel="canonical" href="https://yehyaelezaby24-maker.github.io/portfolio/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1420'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='30' fill='%23f97a3c' text-anchor='middle'%3EYE%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Yahia Elezaby <span>· ordàro</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul id="menu">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#how">How I build</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a class="btn btn-primary btn-sm" href="Yahia-Elezaby-CV.pdf" target="_blank" rel="noopener">View CV</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top" class="hero">
+    <div class="wrap">
+      <p class="eyebrow">AI automation builder · Port Said, Egypt · open to remote roles and projects</p>
+      <h1>I build automation systems that <em>don't drop</em> orders, prices or leads.</h1>
+      <p class="lead">n8n, Supabase/Postgres, WhatsApp and Telegram. The AI handles the language; the database makes the decisions. Every system ships with validation, duplicate protection, monitoring, alerts and backups.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#work">See my work</a>
+        <a class="btn btn-ghost" href="Yahia-Elezaby-CV.pdf" target="_blank" rel="noopener">View CV</a>
+        <a class="btn btn-ghost" href="Yahia-Elezaby-CV.pdf" download>Download CV (PDF)</a>
+        <a class="btn btn-ghost" href="mailto:yahiaelezaby528@gmail.com">Email me</a>
+      </div>
+      <div class="proof" role="list">
+        <div role="listitem"><b>200 / 0</b><span>orders in one hour at up to 15 per second, with 0 lost and 0 duplicates</span></div>
+        <div role="listitem"><b>3</b><span>restaurant clients in Port Said on my ordering and kitchen-screen system</span></div>
+        <div role="listitem"><b>15 / 15</b><span>checks passed in a live security retest, plus 351 automated tests</span></div>
+        <div role="listitem"><b>98 / 100</b><span>real leads passed the filter in my AI outreach pipeline test</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Selected work</p>
+        <h2>Systems I've built</h2>
+        <p>Each project says honestly where it stands: with clients, working, a prototype, or still in development. Names and numbers in screenshots are sample data.</p>
+      </div>
+
+      <article class="feature" aria-labelledby="kds-title">
+        <div>
+          <span class="badge ok">3 restaurant clients · handover in progress</span>
+          <h3 id="kds-title">ordàro KDS: online ordering and kitchen screens for restaurants</h3>
+          <p class="sub">A complete system that replaces phone and WhatsApp orders. Each restaurant gets its own separate copy: database, workflows and repository.</p>
+          <ul class="points">
+            <li><b>Customer side:</b> a web menu with sizes, add-ons, discounts and delivery zones, cash, InstaPay or wallet payment, and a tracking link that also takes complaints.</li>
+            <li><b>Staff screens:</b> the kitchen confirms orders with sound and push alerts, assigns a driver whose number reaches the customer on WhatsApp, and searches by phone. The manager edits prices, availability and zones; drivers use a PIN screen. All install as apps.</li>
+            <li><b>Security:</b> required bot check, signed orders, rate limits per IP and phone, prices calculated in Postgres, bcrypt with lockout, row-level security on every table, an audit log and 90-day data deletion.</li>
+            <li><b>Operations:</b> a watchdog every 10 minutes for offline screens, late orders, database outages and odd logins, a nightly sales report on Telegram and an encrypted daily backup.</li>
+          </ul>
+          <ul class="chips" aria-label="Stack">
+            <li>n8n (self-hosted)</li><li>Supabase / Postgres</li><li>Cloudflare Workers</li><li>Turnstile</li><li>WhatsApp</li><li>Telegram</li><li>GitHub</li>
+          </ul>
+        </div>
+        <div class="shots">
+          <figure class="wide">
+            <img src="assets/img/kds-kitchen.jpg" width="1200" height="900" alt="Kitchen screen showing two new orders with items, payment method, a returning-customer mark and a confirm button" loading="lazy" decoding="async">
+            <figcaption>Kitchen screen (sample data)</figcaption>
+          </figure>
+          <figure class="phone">
+            <img src="assets/img/kds-menu.jpg" width="500" height="900" alt="Customer menu on a phone, with the restaurant name and photos blurred" loading="lazy" decoding="async">
+            <figcaption>Customer menu (client details blurred)</figcaption>
+          </figure>
+          <figure class="phone">
+            <img src="assets/img/kds-driver.jpg" width="450" height="974" alt="Driver screen listing ready orders with address, call button and cash to collect" loading="lazy" decoding="async">
+            <figcaption>Driver screen (sample data)</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <div class="grid" style="margin-top:18px">
+        <article class="card">
+          <a class="media" href="walkthroughs/telegram-ordering.html" aria-label="Watch the restaurant ordering walkthrough">
+            <img src="assets/media/telegram-poster.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
+            <span class="play">Watch the 90-second walkthrough</span>
+          </a>
+          <div class="body">
+            <div class="top"><span class="badge warn">Pitch build · not deployed</span></div>
+            <h3>Restaurant web ordering with Telegram staff confirmation</h3>
+            <p>Customers order from a web menu; each order reaches the staff's Telegram group with confirm, cancel, WhatsApp and call buttons.</p>
+            <p class="result"><b>Load test:</b> 200 orders in one hour through the live site, bursts of 15/s, 0 lost, 0 duplicates, 0 failed runs, 0.63 s median reply.</p>
+            <details>
+              <summary>How it works</summary>
+              <ol>
+                <li>An API-key webhook receives the cart and runs 12 checks, each with a clear Arabic error message.</li>
+                <li>A Postgres function prices the order from the menu table, checks hours and sold-out items, and ignores duplicates.</li>
+                <li>Button presses are checked in the database: who can press and which status change is allowed.</li>
+                <li>A watchdog every 10 minutes resends, reminds and escalates; every night it sends a report and backs up to R2.</li>
+              </ol>
+            </details>
+            <div class="links"><a href="walkthroughs/telegram-ordering.html">Open walkthrough →</a></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="media" href="walkthroughs/reply-classifier.html" aria-label="Watch the reply classifier walkthrough">
+            <img src="assets/media/classifier-poster.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
+            <span class="play">Watch the 75-second walkthrough</span>
+          </a>
+          <div class="body">
+            <div class="top"><span class="badge ok">Working</span></div>
+            <h3>AI reply classifier for outreach</h3>
+            <p>Reads replies to cold outreach, decides what each one means, and moves the lead to the right next step in a Notion CRM.</p>
+            <p class="result"><b>Three outcomes, each with an action:</b> interested gets a booking link, not interested is dropped, unclear waits for a human.</p>
+            <details>
+              <summary>How it works</summary>
+              <ol>
+                <li>A Gmail trigger catches replies to the campaign only.</li>
+                <li>The workflow finds the lead in Notion by email address.</li>
+                <li>Claude Haiku returns strict JSON: intent, confidence and urgency.</li>
+                <li>Plain routing updates the CRM and sends the booking email to interested leads.</li>
+              </ol>
+            </details>
+            <div class="links"><a href="walkthroughs/reply-classifier.html">Open walkthrough →</a></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="media"><img src="assets/img/invoice-reader.jpg" width="1200" height="675" alt="An invoice photo next to the extracted fields, with a warning that the total doesn't add up" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <div class="top"><span class="badge">Tested on sample invoices</span></div>
+            <h3>Invoice reader: photo or PDF to Google Sheets</h3>
+            <p>Upload an invoice photo or PDF from a form. The system extracts supplier, tax number, invoice number, date, amounts and currency into a sheet.</p>
+            <p class="result"><b>Built-in check:</b> if the total doesn't equal subtotal plus tax, the invoice is saved as "needs review" instead of passing silently.</p>
+            <ul class="chips" aria-label="Stack"><li>n8n</li><li>AI document extraction</li><li>Google Sheets</li></ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="body">
+            <div class="top"><span class="badge ok">Working</span></div>
+            <h3>AI cold-email writer</h3>
+            <p>Reads each prospect's website and writes a short email that mentions something real from it, with a human click before anything is sent.</p>
+            <p class="result"><b>Test run:</b> 100 real leads in, 98 passed the filter, emails written with rules for 7 region groups.</p>
+            <details>
+              <summary>How it works</summary>
+              <ol>
+                <li>A new Apollo export in a Drive folder starts the workflow; leads without an email or website are dropped.</li>
+                <li>An LLM picks the pages worth reading (About, Menu, Contact), which are fetched and turned into Markdown.</li>
+                <li>A second LLM writes the email as JSON: under 110 words, banned phrases, no made-up facts.</li>
+                <li>Drafts go to a sheet; an Apps Script sends each one from Gmail when I pick "send".</li>
+              </ol>
+            </details>
+            <ul class="chips" aria-label="Stack"><li>n8n</li><li>Claude</li><li>OpenRouter</li><li>Apps Script</li><li>Gmail API</li></ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="body">
+            <div class="top"><span class="badge warn">Prototype · in testing</span></div>
+            <h3>Real-estate lead qualification bot</h3>
+            <p>A Telegram bot that talks to buyers in Egyptian Arabic and passes the serious ones to sales.</p>
+            <p class="result"><b>7 fields per lead:</b> property type, purpose, budget, timeline, financing and more, scored by rules the client edits in a sheet.</p>
+            <details>
+              <summary>How it works</summary>
+              <ol>
+                <li>The AI collects the 7 fields in a natural conversation.</li>
+                <li>Scoring rules come from a Google Sheet the developer can edit.</li>
+                <li>Qualified leads go to sales agents by round-robin.</li>
+                <li>Questions about projects are answered from the developer's own PDFs through RAG on pgvector.</li>
+              </ol>
+            </details>
+            <ul class="chips" aria-label="Stack"><li>n8n</li><li>Telegram</li><li>Supabase pgvector</li><li>Google Sheets</li></ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="body">
+            <div class="top"><span class="badge warn">In development</span></div>
+            <h3>OrderFlow AI: WhatsApp ordering in Gulf Arabic</h3>
+            <p>Customers order on the official WhatsApp Cloud API, in text or voice notes. One AI step turns the message into JSON; every item is checked against the menu table.</p>
+            <p class="result"><b>The rule:</b> the total always comes from the database, never from the AI, and the order is saved before the customer confirms with buttons.</p>
+            <ul class="chips" aria-label="Stack"><li>n8n</li><li>WhatsApp Cloud API</li><li>Supabase</li><li>OpenRouter</li></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">How I build</p>
+        <h2>The parts most demos skip</h2>
+        <p>A workflow that works once on a test message is easy. These are what keep it working with real customers when nobody is watching.</p>
+      </div>
+      <div class="principles">
+        <div><h3>Check before saving</h3><p>Every input is validated, and the customer gets a clear message saying what to fix.</p></div>
+        <div><h3>Never save twice</h3><p>Webhooks retry. Each order or message carries an ID, so a repeat is ignored.</p></div>
+        <div><h3>Numbers from the database</h3><p>Prices and totals are calculated in Postgres. The AI never invents a price.</p></div>
+        <div><h3>Know when it breaks</h3><p>An error workflow sends the failed node, the error and a link to the run on Telegram.</p></div>
+        <div><h3>Watch the stuck cases</h3><p>Scheduled checks find orders nobody confirmed and messages that never arrived.</p></div>
+        <div><h3>Back up and test under load</h3><p>Data is backed up every night, and I load-test before a client relies on the system.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Services</p>
+        <h2>What I can build for you</h2>
+        <p>Focused systems, each solving one problem that costs a business time or money every month.</p>
+      </div>
+      <div class="services">
+        <article><h3>Ordering and booking</h3><p>Orders from a web menu, WhatsApp or Telegram, straight to your staff, with prices from your own menu.</p>
+          <ul><li>Automatic totals and duplicate protection</li><li>Staff screens or one-tap Telegram confirmation</li><li>Menu and prices you edit yourself</li><li>Nightly sales report</li></ul></article>
+        <article><h3>AI agents and lead pipelines</h3><p>Agents that read, classify and act, with a human step where it matters.</p>
+          <ul><li>Lead capture, scoring and follow-up</li><li>Email and document reading into your CRM or sheets</li><li>Answers from your own documents (RAG)</li><li>Approval steps before anything is sent</li></ul></article>
+        <article><h3>Monitoring and maintenance</h3><p>Keeping existing n8n systems healthy so problems are found before customers notice.</p>
+          <ul><li>Error alerts with the failed step and a link</li><li>Watchdogs for stuck or late work</li><li>Backups and change history on GitHub</li><li>Monthly check and fixes</li></ul></article>
+      </div>
+      <ul class="chips" style="margin-top:26px" aria-label="Tools I work with">
+        <li>n8n</li><li>Supabase / Postgres</li><li>pgvector</li><li>Redis</li><li>WhatsApp Cloud API</li><li>Telegram Bot API</li><li>Claude</li><li>OpenAI</li><li>OpenRouter</li><li>Gmail API</li><li>Google Sheets</li><li>Notion</li><li>Cloudflare</li><li>Docker</li><li>GitHub</li><li>JavaScript</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-box">
+        <div>
+          <h2>Let's build something that keeps working.</h2>
+          <p>Tell me where your business loses time or orders, or what your team needs automated. I'll tell you honestly whether automation is worth it.</p>
+          <div class="actions" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:22px">
+            <a class="btn btn-primary" href="https://calendar.app.google/wBZazmrXCaq9r8Eu9" target="_blank" rel="noopener">Book a 15-minute call</a>
+            <a class="btn btn-ghost" href="Yahia-Elezaby-CV.pdf" target="_blank" rel="noopener">View CV</a>
+            <a class="btn btn-ghost" href="Yahia-Elezaby-CV.pdf" download>Download CV</a>
+          </div>
+        </div>
+        <ul class="contact-list">
+          <li><span>Email</span><a href="mailto:yahiaelezaby528@gmail.com">yahiaelezaby528@gmail.com</a></li>
+          <li><span>Phone</span><a href="tel:+201287609674">+20 128 760 9674</a></li>
+          <li><span>Languages</span>Arabic (native) · English (professional)</li>
+          <li><span>Based in</span>Port Said, Egypt · remote</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Yahia Elezaby — AI Automation Builder · Co-founder, ordàro</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var btn = document.querySelector('.menu-btn'), menu = document.getElementById('menu');
+    if (!btn || !menu) return;
+    btn.addEventListener('click', function () {
+      var open = menu.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    menu.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A') { menu.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+    });
+  })();
+</script>
+</body>
+</html>

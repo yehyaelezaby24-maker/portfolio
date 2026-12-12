@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reply classifier walkthrough — Yahia Elezaby</title>
+<meta name="description" content="A 75-second walkthrough of an n8n workflow that reads replies to cold outreach, classifies them with one AI step and updates a Notion CRM.">
+<meta name="theme-color" content="#0f1420">
+<meta property="og:title" content="Reply classifier walkthrough — Yahia Elezaby">
+<meta property="og:description" content="A 75-second walkthrough of an n8n workflow that reads replies to cold outreach, classifies them with one AI step and updates a Notion CRM.">
+<meta property="og:image" content="../assets/media/classifier-poster.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Yahia Elezaby <span>· ordàro</span></a>
+    <a class="btn btn-primary btn-sm" href="../Yahia-Elezaby-CV.pdf" target="_blank" rel="noopener">View CV</a>
+  </div>
+</header>
+<main>
+  <div class="wt-hero">
+    <div class="wrap">
+      <a class="back" href="../index.html#work">← All projects</a>
+      <p class="eyebrow">Walkthrough · 1:18 · n8n + Claude Haiku + Notion</p>
+      <h1>Every reply to your outreach gets read, sorted and filed in your CRM</h1>
+      <p>Built for my own cold-email outreach to restaurant owners. Gmail in, Notion CRM out, and one AI step in the middle that returns strict JSON, so the routing after it is plain and predictable.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="../assets/media/classifier-poster.jpg" width="1280" height="720">
+        <source src="../assets/media/classifier-walkthrough.mp4" type="video/mp4">
+        Your browser can't play this video. <a href="../assets/media/classifier-walkthrough.mp4">Download it instead</a>.
+      </video>
+    </div>
+    <p class="player-note">The emails and company names in the video are sample data. The video has no sound.</p>
+    <div class="wt-grid">
+      <div>
+        <h2>What you'll see</h2>
+        <ol class="steps">
+          <li><span><b>Catch the reply.</b> A Gmail trigger picks up replies to the campaign only, so other mail is never touched.</span></li>
+          <li><span><b>Find the lead.</b> The sender's address is matched to the lead in the Notion CRM.</span></li>
+          <li><span><b>Classify once.</b> Claude Haiku returns JSON with the intent (interested, not interested or unclear), a confidence score and urgency, checked by a structured output parser.</span></li>
+          <li><span><b>Interested.</b> A booking-link email goes out and the CRM status changes to "meeting link sent".</span></li>
+          <li><span><b>Not interested.</b> The lead is marked "Drop" and gets no more emails.</span></li>
+          <li><span><b>Unclear.</b> Auto-replies and one-word answers are left for me to read, so a human decides.</span></li>
+        </ol>
+      </div>
+      <aside class="facts" aria-label="Project facts">
+          <div><h3>Why one AI step</h3><p>The model only reads language. Everything after it is fixed routing, so the same reply always leads to the same action.</p></div>
+          <div><h3>Stack</h3><p>n8n · Gmail Trigger · Claude Haiku · Structured Output Parser · Notion</p></div>
+          <div><h3>Pairs with</h3><p>An AI cold-email writer that tested 100 real leads, 98 of which passed the filter.</p></div>
+          <div><h3>Status</h3><p>Working in my own outreach.</p></div>
+      </aside>
+    </div>
+    <div class="next">
+      <a class="btn btn-ghost" href="telegram-ordering.html">Next: restaurant ordering →</a>
+      <a class="btn btn-primary" href="mailto:yahiaelezaby528@gmail.com">Email me about a project</a>
+    </div>
+  </div>
+</main>
+<footer><div class="wrap"><span>Yahia Elezaby — AI Automation Builder · Co-founder, ordàro</span><a href="../index.html">Home</a></div></footer>
+</body>
+</html>
