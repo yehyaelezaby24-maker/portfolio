@@ -26,3 +26,14 @@ footer{color:#7d8798;font-size:13px;padding:24px 0 48px}
 .vsw .lang button:focus-visible{outline:2px solid #ffc35c;outline-offset:2px}
 .vsw:not(.ready) .lang{display:none}
 .cap[dir=rtl]{text-align:right}
+
+/* English | العربية */
+.sitelang{display:inline-flex;border:1px solid #2a3140;border-radius:8px;padding:2px;gap:2px;direction:ltr;vertical-align:middle}
+.sitelang button{border:0;background:transparent;color:#aab2c0;font:500 13px/1 Inter,sans-serif;padding:6px 10px;border-radius:6px;cursor:pointer}
+.sitelang button[lang=ar]{font-family:"IBM Plex Sans Arabic",sans-serif}
+.sitelang button[aria-pressed=true]{background:#fff;color:#0b0d12}
+[dir=rtl] body *:not(code):not(pre){font-family:"IBM Plex Sans Arabic",Inter,sans-serif!important;letter-spacing:0!important;text-transform:none!important}
+[dir=rtl] nav a{margin-left:0;margin-right:16px}
+[dir=rtl] ol,[dir=rtl] ul{padding-left:0;padding-right:20px}
+[dir=rtl] .res{border-left:1px solid #2a3140;border-right:3px solid #ff7a3d}
+.vsw .lang{direction:ltr}
