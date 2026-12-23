@@ -17,3 +17,12 @@ p,li{color:#cfd5df}ol,ul{padding-left:20px}li{margin:7px 0}li b{color:#fff}
 .next{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:48px 0 0;padding:24px 0;border-top:1px solid #1d222c}
 .next a{text-decoration:none;border-bottom:1px solid #ff7a3d;font-weight:600}
 footer{color:#7d8798;font-size:13px;padding:24px 0 48px}
+
+.vsw{position:relative}.vsw video{display:block;width:100%}
+.vsw .lang{position:absolute;top:10px;inset-inline-end:10px;z-index:2;display:flex;gap:2px;padding:3px;border-radius:999px;background:rgba(11,12,16,.78);border:1px solid rgba(255,255,255,.16)}
+.vsw .lang button{all:unset;cursor:pointer;font:600 12px/1 Inter,system-ui,sans-serif;color:#cfd3da;padding:7px 11px;border-radius:999px}
+.vsw .lang button[lang=ar]{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif}
+.vsw .lang button[aria-pressed=true]{background:#fff;color:#0b0c10}
+.vsw .lang button:focus-visible{outline:2px solid #ffc35c;outline-offset:2px}
+.vsw:not(.ready) .lang{display:none}
+.cap[dir=rtl]{text-align:right}

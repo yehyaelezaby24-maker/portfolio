@@ -450,6 +450,13 @@ ol.steps.focus li.hl::before{background:var(--inv);color:var(--invtx);border-col
 #about .status-line{color:var(--mute);font-size:15px;margin-top:8px}
 .tools-line{margin-top:26px;color:var(--mute);font-size:14.5px;text-align:center}
 .flag .media.who{justify-content:flex-start}
+.vsw .lang{position:absolute;top:10px;inset-inline-end:10px;z-index:2;display:flex;gap:2px;padding:3px;border-radius:999px;background:rgba(11,12,16,.78);border:1px solid rgba(255,255,255,.16)}
+.vsw .lang button{all:unset;cursor:pointer;font:600 12px/1 var(--sans,system-ui);color:#cfd3da;padding:7px 11px;border-radius:999px}
+.vsw .lang button[lang=ar]{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif}
+.vsw .lang button[aria-pressed=true]{background:#fff;color:#0b0c10}
+.vsw .lang button:focus-visible{outline:2px solid #ffc35c;outline-offset:2px}
+.vsw:not(.ready) .lang{display:none}
+.cap[dir=rtl]{text-align:right;font-family:"IBM Plex Sans Arabic",system-ui,sans-serif}
 </style>
 </head>
 <body>
@@ -546,8 +553,8 @@ ol.steps.focus li.hl::before{background:var(--inv);color:var(--invtx);border-col
 
     <article class="flag rv" id="kds" data-g="done">
       <div class="media who">
-        <div class="vid story"><video controls preload="metadata" playsinline poster="assets/media/ordaro-steps-poster.jpg" aria-label="ordàro in 14 numbered steps, from the menu to the nightly report, on demo screens"><source media="(max-width: 640px)" src="assets/media/ordaro-steps-vertical.mp4"><source src="assets/media/ordaro-steps-wide.mp4"></video></div>
-        <p class="cap">57 seconds, 14 numbered steps: one order from the menu to the kitchen, the driver, tracking, a complaint, the manager and the nightly report. Demo restaurant, made-up order.</p>
+        <div class="vid story vsw" data-video="ordaro" data-label-en="ordàro in 7 scenes on demo screens: one order from the menu to the kitchen, the driver and tracking, then the owner's reports and the nightly report" data-label-ar="ordàro في 7 مشاهد على شاشات تجريبية: طلب واحد من المنيو للمطبخ والطيار والمتابعة، وبعدها تقارير صاحب المطعم وتقرير آخر الليل"><div class="lang" role="group" aria-label="Video language"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="ar" lang="ar" aria-pressed="false">العربية</button></div><video controls preload="metadata" playsinline aria-label="ordàro in 7 scenes on demo screens: one order from the menu to the kitchen, the driver and tracking, then the owner's reports and the nightly report"></video><noscript><a href="assets/media/ordaro-clear-wide.mp4">Watch the video</a></noscript></div>
+        <p class="cap" data-cap-en="39 seconds, 7 scenes: one order from the menu to the kitchen, the driver and tracking, then the owner's reports and the nightly report. Demo restaurant, made-up order." data-cap-ar="39 ثانية، 7 مشاهد: طلب واحد من المنيو للمطبخ والطيار والمتابعة، وبعدها تقارير صاحب المطعم وتقرير آخر الليل. مطعم تجريبي وطلب متألف.">39 seconds, 7 scenes: one order from the menu to the kitchen, the driver and tracking, then the owner's reports and the nightly report. Demo restaurant, made-up order.</p>
       </div>
       <div class="body">
         <div class="meta"><span class="kind">The restaurant ordering platform I co-founded</span><span class="st ok">Live at 2 restaurants</span></div>
@@ -562,8 +569,8 @@ ol.steps.focus li.hl::before{background:var(--inv);color:var(--invtx);border-col
 
     <article class="flag rv" id="real-estate" data-g="wip">
       <div class="media who">
-        <div class="vid story"><video controls preload="metadata" playsinline poster="assets/media/realestate-steps-poster.jpg" aria-label="The real-estate lead bot in 7 numbered steps, qualifying a made-up buyer on demo screens"><source media="(max-width: 640px)" src="assets/media/realestate-steps-vertical.mp4"><source src="assets/media/realestate-steps-wide.mp4"></video></div>
-        <p class="cap">42 seconds, 7 numbered steps: the chat, the 7 answers, a brochure answer, the score, contact details and the hand-off to sales. Made-up developer, project and buyer.</p>
+        <div class="vid story vsw" data-video="realestate" data-label-en="The real-estate lead bot in 7 scenes, qualifying a made-up buyer on demo screens" data-label-ar="بوت العقارات في 7 مشاهد، بيقيّم مشتري متألف على شاشات تجريبية"><div class="lang" role="group" aria-label="Video language"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="ar" lang="ar" aria-pressed="false">العربية</button></div><video controls preload="metadata" playsinline aria-label="The real-estate lead bot in 7 scenes, qualifying a made-up buyer on demo screens"></video><noscript><a href="assets/media/realestate-clear-wide.mp4">Watch the video</a></noscript></div>
+        <p class="cap" data-cap-en="40 seconds, 7 scenes: the bot chats in Arabic, answers from the brochure, collects 7 answers, scores the buyer with your rules, takes contact details and hands off to the next salesperson. Made-up developer, project and buyer." data-cap-ar="40 ثانية، 7 مشاهد: البوت بيرد بالعربي، وبيجاوب من البروشور، وبيجمع 7 إجابات، وبيقيّم المشتري بقواعدك، وبياخد رقمه وإيميله، ويبعته للسيلز اللي عليه الدور. مطوّر ومشروع ومشتري متألفين.">40 seconds, 7 scenes: the bot chats in Arabic, answers from the brochure, collects 7 answers, scores the buyer with your rules, takes contact details and hands off to the next salesperson. Made-up developer, project and buyer.</p>
       </div>
       <div class="body">
         <div class="meta"><span class="kind">Real estate</span><span class="st wip">Prototype</span></div>
@@ -620,7 +627,7 @@ ol.steps.focus li.hl::before{background:var(--inv);color:var(--invtx);border-col
       <article data-g="done" class="rv row" id="reply-classifier">
         <div class="name"><span class="kind">Outreach · stage 3 of the email pipeline</span><h3>AI reply classifier</h3><span class="st ok">Tested with example data</span></div>
         <div>
-          <div class="vid"><video controls preload="none" playsinline poster="assets/media/classifier-poster.jpg" src="assets/media/classifier-walkthrough.mp4" aria-label="Walkthrough of the AI reply classifier"></video></div>
+          <div class="vid story vsw" data-video="classifier" data-label-en="The AI reply classifier in 6 scenes on example replies: out-of-office skipped, lead found in the CRM, AI decision with the reason, booking link sent" data-label-ar="مصنّف الردود في 6 مشاهد على ردود تجريبية: الرد الأوتوماتيك بيتجاهل، والعميل بيتلاقي في الـ CRM، والذكاء الاصطناعي بيقرر ويقول السبب، ولينك الحجز بيتبعت"><div class="lang" role="group" aria-label="Video language"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="ar" lang="ar" aria-pressed="false">العربية</button></div><video controls preload="metadata" playsinline aria-label="The AI reply classifier in 6 scenes on example replies: out-of-office skipped, lead found in the CRM, AI decision with the reason, booking link sent"></video><noscript><a href="assets/media/classifier-clear-wide.mp4">Watch the video</a></noscript></div>
           <p class="sub">Sorting replies by hand is slow. This reads each reply and takes the next step for you.</p>
           <ul class="pts"><li>Interested: they get a link to book a call</li><li>Not interested: no more emails. Unclear: left for me to read</li></ul>
           <details class="more"><summary>What it does</summary>
@@ -642,7 +649,7 @@ ol.steps.focus li.hl::before{background:var(--inv);color:var(--invtx);border-col
       <article data-g="done" class="rv row">
         <div class="name"><span class="kind">Outreach</span><h3>AI cold-email pipeline</h3><span class="st ok">Built and tested, no emails sent yet</span></div>
         <div>
-          <div class="vid story"><video controls preload="metadata" playsinline poster="assets/media/emails-story-poster.jpg" aria-label="The email pipeline on demo data, in 8 numbered steps: a restaurant list, the website it reads, the email it writes, your approval, and replies sorted"><source media="(max-width: 640px)" src="assets/media/emails-story-vertical.mp4"><source src="assets/media/emails-story-wide.mp4"></video></div>
+          <div class="vid story vsw" data-video="emails" data-label-en="The email pipeline in 6 scenes on demo data: a restaurant list, the website it reads, the email it writes, your approval, and replies sorted" data-label-ar="الإيميلات في 6 مشاهد على داتا تجريبية: لستة مطاعم، والموقع اللي بيقراه، والإيميل اللي بيكتبه، وموافقتك، والردود متفرزة"><div class="lang" role="group" aria-label="Video language"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="ar" lang="ar" aria-pressed="false">العربية</button></div><video controls preload="metadata" playsinline aria-label="The email pipeline in 6 scenes on demo data: a restaurant list, the website it reads, the email it writes, your approval, and replies sorted"></video><noscript><a href="assets/media/emails-clear-wide.mp4">Watch the video</a></noscript></div>
           <p class="sub">A personal first email takes time to write for every lead. This reads each restaurant's website and drafts a short email that mentions something real from it.</p>
           <ul class="pts"><li>Nothing is sent until I approve it with one click</li><li>Started from an n8n course project, rebuilt for restaurants</li></ul>
           <details class="more"><summary>What it does</summary>
@@ -664,7 +671,7 @@ ol.steps.focus li.hl::before{background:var(--inv);color:var(--invtx);border-col
       <article data-g="done" class="rv row" id="invoice-reader">
         <div class="name"><span class="kind">Finance and admin · Saudi VAT invoices</span><h3>Invoice reader</h3><span class="st ok">Tested on sample invoices</span></div>
         <div>
-          <div class="vid story"><video controls preload="metadata" playsinline poster="assets/media/invoice-steps-poster.jpg" aria-label="The invoice reader in 6 numbered steps on sample invoices: upload, reading, four checks, a sheet row, and one invoice flagged for review"><source media="(max-width: 640px)" src="assets/media/invoice-steps-vertical.mp4"><source src="assets/media/invoice-steps-wide.mp4"></video></div>
+          <div class="vid story vsw" data-video="invoice" data-label-en="The invoice reader in 6 scenes on sample invoices: upload, reading, four checks, a sheet row, and one invoice flagged for review" data-label-ar="قارئ الفواتير في 6 مشاهد على فواتير تجريبية: الرفع، والقراية، و4 مراجعات، وسطر في الشيت، وفاتورة متعلّمة للمراجعة"><div class="lang" role="group" aria-label="Video language"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="ar" lang="ar" aria-pressed="false">العربية</button></div><video controls preload="metadata" playsinline aria-label="The invoice reader in 6 scenes on sample invoices: upload, reading, four checks, a sheet row, and one invoice flagged for review"></video><noscript><a href="assets/media/invoice-clear-wide.mp4">Watch the video</a></noscript></div>
           <p class="sub">Typing invoices into a sheet is slow and mistakes slip in. Send a photo or PDF and the details land in a Google Sheet.</p>
           <ul class="pts"><li>Checks that subtotal plus VAT equals the total, and that the VAT number has the right format</li><li>Each invoice is marked OK or needs review, with the reason</li></ul>
           <details class="more"><summary>What it does</summary>
@@ -870,6 +877,7 @@ ol.steps.focus li.hl::before{background:var(--inv);color:var(--invtx);border-col
   </div>
 </div></dialog>
 
+<script src="assets/js/videos.js" data-base="assets/media/" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Flip.min.js" defer crossorigin="anonymous" referrerpolicy="no-referrer"></script>
