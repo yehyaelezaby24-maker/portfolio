@@ -62,7 +62,7 @@ window.AR_DICT = {
 "simulated attacks blocked on the live site.": "هجمة تجريبية اتصدّت على الموقع الشغال.",
 "automated tests across the database, code, website and API.": "اختبار أوتوماتيك على قاعدة البيانات، والكود، والموقع، والـ API.",
 "Stack": "الأدوات",
-"Next case: AI reply classifier →": "الحالة اللي بعدها: مصنّف الردود (بالإنجليزي) ←",
+"Next case: AI reply classifier →": "الحالة اللي بعدها: مصنّف الردود ←",
 "Email me about a project": "ابعتلي إيميل عن مشروع",
 "Yahia Elezaby · n8n & AI Automation Specialist · Co-founder, ordàro · Port Said, Egypt": "Yahia Elezaby · متخصص n8n وأوتوميشن بالذكاء الاصطناعي · شريك مؤسس في ordàro · بورسعيد، مصر",
 "Kitchen screen with new orders": "شاشة المطبخ وفيها طلبات جديدة",

@@ -4,40 +4,51 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Reply classifier walkthrough — Yahia Elezaby</title>
-<meta name="description" content="A 75-second walkthrough of an n8n workflow that reads replies to cold outreach, classifies them with one AI step and updates a Notion CRM.">
+<meta name="description" content="A 33-second walkthrough of an n8n workflow that reads replies to cold outreach, classifies them with one AI step and updates a Notion CRM.">
 <meta name="theme-color" content="#0f1420">
 <meta property="og:title" content="Reply classifier walkthrough — Yahia Elezaby">
-<meta property="og:description" content="A 75-second walkthrough of an n8n workflow that reads replies to cold outreach, classifies them with one AI step and updates a Notion CRM.">
-<meta property="og:image" content="../assets/media/classifier-poster.jpg">
+<meta property="og:description" content="A 33-second walkthrough of an n8n workflow that reads replies to cold outreach, classifies them with one AI step and updates a Notion CRM.">
+<meta property="og:image" content="../assets/media/classifier-clear-wide-poster.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="../assets/css/site.css">
+<style>
+.vsw{position:relative}.vsw video{display:block;width:100%;border-radius:14px}
+.vsw .lang{position:absolute;top:10px;inset-inline-end:10px;z-index:2;display:flex;gap:2px;padding:3px;border-radius:999px;background:rgba(11,12,16,.78);border:1px solid rgba(255,255,255,.16);direction:ltr}
+.vsw .lang button{all:unset;cursor:pointer;font:600 12px/1 Inter,system-ui,sans-serif;color:#cfd3da;padding:7px 11px;border-radius:999px}
+.vsw .lang button[lang=ar],.sitelang button[lang=ar]{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif}
+.vsw .lang button[aria-pressed=true]{background:#fff;color:#0b0c10}
+.vsw:not(.ready) .lang{display:none}
+.navr{display:flex;align-items:center;gap:10px}
+.sitelang{display:inline-flex;border:1px solid var(--line,#d9dce3);border-radius:8px;padding:2px;gap:2px;direction:ltr}
+.sitelang button{border:0;background:transparent;color:#4a5161;font:500 13px/1 Inter,sans-serif;padding:7px 10px;border-radius:6px;cursor:pointer}
+.sitelang button[aria-pressed=true]{background:#0f1420;color:#fff}
+.player .vsw video{aspect-ratio:auto}
+@media(max-width:640px){.player{max-width:420px;margin-inline:auto}}
+.nav .btn{white-space:nowrap}@media(max-width:430px){.nav .brand span{display:none}}
+.cap[dir=rtl]{text-align:right}
+[dir=rtl] body *:not(code){font-family:"IBM Plex Sans Arabic",Inter,sans-serif!important;letter-spacing:0!important;text-transform:none!important}
+</style>
 </head>
 <body>
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="../index.html">Yahia Elezaby <span>· ordàro</span></a>
-    <a class="btn btn-primary btn-sm" href="../Yahia-Elezaby-CV.pdf" target="_blank" rel="noopener">View CV</a>
+    <span class="navr"><span class="sitelang" role="group" aria-label="Language" hidden><button type="button" data-sl="en" lang="en" aria-pressed="true">EN</button><button type="button" data-sl="ar" lang="ar" aria-pressed="false">ع</button></span><a class="btn btn-primary btn-sm" href="../Yahia-Elezaby-CV.pdf" target="_blank" rel="noopener">View CV</a></span>
   </div>
 </header>
 <main>
   <div class="wt-hero">
     <div class="wrap">
       <a class="back" href="../index.html#work">← All projects</a>
-      <p class="eyebrow">Walkthrough · 1:18 · n8n + Claude Haiku + Notion</p>
+      <p class="eyebrow">Walkthrough · 33 seconds · n8n + Claude Haiku + Notion</p>
       <h1>Every reply to your outreach gets read, sorted and filed in your CRM</h1>
       <p>Built for my own cold-email outreach to restaurant owners. Gmail in, Notion CRM out, and one AI step in the middle that returns strict JSON, so the routing after it is plain and predictable.</p>
     </div>
   </div>
   <div class="wrap">
-    <div class="player">
-      <video controls playsinline preload="none" poster="../assets/media/classifier-poster.jpg" width="1280" height="720">
-        <source src="../assets/media/classifier-walkthrough.mp4" type="video/mp4">
-        Your browser can't play this video. <a href="../assets/media/classifier-walkthrough.mp4">Download it instead</a>.
-      </video>
-    </div>
-    <p class="player-note">The emails and company names in the video are sample data. The video has no sound.</p>
+    <div class="player"><div class="vsw" data-video="classifier" data-label-en="The AI reply classifier in 6 scenes on example replies: out-of-office skipped, lead found in the CRM, AI decision with the reason, booking link sent" data-label-ar="مصنّف الردود في 6 مشاهد على ردود تجريبية: الرد الأوتوماتيك بيتجاهل، والعميل بيتلاقي في الـ CRM، والذكاء الاصطناعي بيقرر ويقول السبب، ولينك الحجز بيتبعت"><div class="lang" role="group" aria-label="Video language"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="ar" lang="ar" aria-pressed="false">العربية</button></div><video controls preload="metadata" playsinline aria-label="The AI reply classifier in 6 scenes on example replies: out-of-office skipped, lead found in the CRM, AI decision with the reason, booking link sent"></video><noscript><a href="../assets/media/classifier-clear-wide.mp4">Watch the video</a></noscript></div><p class="player-note cap" data-cap-en="33 seconds, 6 scenes: an out-of-office reply skipped, the lead found in the CRM, the AI decision with its reason, and the booking link sent. Example replies." data-cap-ar="33 ثانية، 6 مشاهد: الرد الأوتوماتيك بيتجاهل، والعميل بيتلاقي في الـ CRM، والذكاء الاصطناعي بيقرر ويقول السبب، ولينك الحجز بيتبعت. ردود تجريبية.">33 seconds, 6 scenes: an out-of-office reply skipped, the lead found in the CRM, the AI decision with its reason, and the booking link sent. Example replies.</p></div>
     <div class="wt-grid">
       <div>
         <h2>What you'll see</h2>
@@ -64,5 +75,5 @@
   </div>
 </main>
 <footer><div class="wrap"><span>Yahia Elezaby — n8n &amp; AI Automation Specialist · Co-founder, ordàro</span><a href="../index.html">Home</a></div></footer>
-</body>
+<script src="../assets/js/videos.js" data-base="../assets/media/" defer></script><script src="../assets/js/ar-walkthrough.js" defer></script><script src="../assets/js/lang.js" defer></script></body>
 </html>
